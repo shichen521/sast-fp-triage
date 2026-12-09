@@ -1,0 +1,9 @@
+{
+  "suppressions": [
+    {
+      "rule": "example.rule.with.measured.high.fp.rate",
+      "measured_fp": "300/320",
+      "reason": "fires on every getter; needs sink constraint upstream"
+    }
+  ]
+}
