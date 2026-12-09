@@ -1,0 +1,12 @@
+{
+  "results": [
+    {"check_id": "js.exec.tainted", "path": "src/api/run.js", "start": {"line": 12}, "extra": {"lines": "exec(userInput)"}},
+    {"check_id": "js.exec.tainted", "path": "src/admin/run.js", "start": {"line": 31}, "extra": {"lines": "exec(userInput)"}},
+    {"check_id": "js.exec.tainted", "path": "src/api/export.js", "start": {"line": 7}, "extra": {"lines": "exec(cmd)"}},
+    {"check_id": "js.exec.tainted", "path": "test/run.test.js", "start": {"line": 3}, "extra": {"lines": "exec(x)"}},
+    {"check_id": "py.subprocess", "path": "svc/job.py", "start": {"line": 19}, "extra": {"lines": "subprocess.call(name)"}},
+    {"check_id": "py.subprocess", "path": "svc/job.py", "start": {"line": 77}, "extra": {"lines": "subprocess.call(\"date\")"}},
+    {"check_id": "py.subprocess", "path": "svc/job.py", "start": {"line": 90}, "extra": {"lines": "subprocess.call(\"/bin/true\")"}},
+    {"check_id": "java.xxe", "path": "web/Xml.java", "start": {"line": 41}, "extra": {"lines": "new SAXParserFactory()"}}
+  ]
+}
